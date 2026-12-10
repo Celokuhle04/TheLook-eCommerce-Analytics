@@ -16,12 +16,12 @@ The project follows an end-to-end analytical workflow, from data preparation and
 
 ### Executive Overview
 
-![Executive Overview](screenshots/executive_overview.p
+![Executive Overview](screenshots/executive_overview-1.p
 ng)
 
 ### Product Performance
 
-![Product Performance](screenshots/product_performance.ng)
+![Product Performance](screenshots/product_performance.png)
 
 ### Customer Analysis
 
