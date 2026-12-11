@@ -185,4 +185,4 @@ This project demonstrates the application of SQL Server, Python, Excel and Power
 
 ## Author
 
-*Celokuhle Sandise Ntete* — Junior Data Analyst | Honours Mathematics
+*Celokuhle Sandise Ntete* — Junior Data Analyst | BSc Honours Mathematics
